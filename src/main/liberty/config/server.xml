@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<server description="traqqr-dev-server">
+    <featureManager>
+        <platform>jakartaee-10.0</platform>
+
+        <!-- Features managed by the Jakarta EE platform -->
+        <feature>cdi</feature>
+        <feature>jsonb</feature>
+        <feature>restfulWS</feature>
+    </featureManager>
+
+    <application location="jaxrs-starting-twice.war" name="jaxrs-starting-twice" />
+
+    <logging isoDateFormat="true" />
+
+    <applicationMonitor dropinsEnabled="false" />
+    <webContainer deferServletLoad="false" />
+    <cdi12 enableImplicitBeanArchives="false" />
+</server>
